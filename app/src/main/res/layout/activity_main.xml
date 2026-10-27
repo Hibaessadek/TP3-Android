@@ -1,0 +1,32 @@
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="20dp">
+
+    <TextView
+        android:id="@+id/txtCompteur"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="40sp"
+        android:layout_marginBottom="20dp" />
+
+    <Button
+        android:id="@+id/btnIncrementer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Incrémenter" />
+
+    <Button
+        android:id="@+id/btnDecrementer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Décrémenter" />
+
+</LinearLayout>
+
+
